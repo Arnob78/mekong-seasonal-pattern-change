@@ -4,7 +4,7 @@ Supporting material for the manuscript "Separating Overall Shifts from Changes i
 
 ## Contents
 
-- `Codes/`: Python scripts for the download and analysis, numbered in the order they are run. The script that only draws the figures of the paper is not included
+- `Codes/`: Python scripts, numbered in the order they are run
 - `maps/`: change maps (GeoTIFF, 500 m, WGS 84 / UTM zone 48N, EPSG:32648, 540 x 600 pixels)
 - `tables/`: summary tables (CSV). The `sens_*` folders hold the sensitivity runs
 - `environment.yml`: conda environment
@@ -61,6 +61,7 @@ python Codes/04_Class_Profiles.py
 python Codes/05_Validate_JRC_DW.py
 python Codes/06_Baseline_Comparison.py
 python Codes/07_MCD12_Provinces.py
+python Codes/08_Figures.py
 ```
 
 Sensitivity runs use the options `--tag`, `--min-cover`, `--bw-scale`, `--p1` and `--p3` of `03_MMD_Change.py`.
