@@ -1,0 +1,13 @@
+comparison,direction,n_pixels,share_of_testable,median_d_mean_W,median_d_dW,median_d_A_tW,median_d_mean_V,median_d_dV,median_d_A_tV,median_d_A_WV
+P1vP2,no structural change,135523,1.0,0.0264,0.0172,-0.0083,0.0256,-0.0078,0.0008,-0.0017
+P1vP2,"cycle weaker, less green",0,0.0,,,,,,,
+P1vP2,"cycle weaker, greener",0,0.0,,,,,,,
+P1vP2,cycle stronger,0,0.0,,,,,,,
+P2vP3,no structural change,130957,0.989,0.0052,0.0279,-0.0027,0.0109,0.0069,0.0037,0.0003
+P2vP3,"cycle weaker, less green",309,0.0023,-0.0215,0.0418,-0.0069,-0.0315,-0.1699,0.0632,0.0166
+P2vP3,"cycle weaker, greener",505,0.0038,0.0021,0.0444,-0.0106,0.0362,-0.1781,0.0513,0.0099
+P2vP3,cycle stronger,649,0.0049,0.0102,0.071,-0.0086,-0.0191,0.0805,0.0082,-0.0098
+P1vP3,no structural change,110484,0.7868,0.0312,0.0359,-0.0091,0.0355,-0.0008,0.0037,-0.0013
+P1vP3,"cycle weaker, less green",2194,0.0156,-0.0075,0.0318,-0.0145,-0.035,-0.0553,0.0119,0.0097
+P1vP3,"cycle weaker, greener",10729,0.0764,0.0219,0.0564,-0.029,0.0649,-0.177,0.0392,0.0133
+P1vP3,cycle stronger,17017,0.1212,0.0469,0.1119,-0.0134,0.0514,0.0283,0.0112,-0.0118

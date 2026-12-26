@@ -1,0 +1,14 @@
+name: 21_Land_new_paper
+channels:
+  - conda-forge
+dependencies:
+  - pandas
+  - matplotlib
+  - geopandas
+  - numpy
+  - python=3.11
+  - pillow
+  - earthengine-api
+  - scipy
+  - rasterio
+  - pyproj

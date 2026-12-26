@@ -1,0 +1,5 @@
+comparison,direction,n_pixels,share_of_testable,median_d_mean_W,median_d_dW,median_d_A_tW,median_d_mean_V,median_d_dV,median_d_A_tV,median_d_A_WV
+P1vP3,no structural change,115121,0.8198,0.0313,0.037,-0.0094,0.0357,-0.0009,0.0038,-0.0013
+P1vP3,"cycle weaker, less green",1731,0.0123,-0.0062,0.0273,-0.0145,-0.0338,-0.0715,0.0146,0.0109
+P1vP3,"cycle weaker, greener",9144,0.0651,0.0216,0.0569,-0.0291,0.0654,-0.1834,0.0415,0.0137
+P1vP3,cycle stronger,14428,0.1027,0.0468,0.1166,-0.0127,0.0529,0.0269,0.0124,-0.012

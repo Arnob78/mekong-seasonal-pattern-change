@@ -1,0 +1,6 @@
+group,n_pixels,t_up,t_down,mk_up,mk_down,median_sen_slope_per_decade,median_dEVI_P3_minus_P1
+no change,82318,0.3404,0.0372,0.3474,0.0419,0.0184,0.0315
+level only,28166,0.5855,0.1215,0.5866,0.1208,0.0284,0.0476
+"cycle weaker, less green",2194,0.0,0.4471,0.0,0.3851,-0.0189,-0.0335
+"cycle weaker, greener",10729,0.6665,0.0,0.6727,0.0,0.039,0.0665
+cycle stronger,17017,0.5684,0.145,0.5903,0.1429,0.0331,0.0543

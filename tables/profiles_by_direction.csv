@@ -1,0 +1,481 @@
+class,period,index,composite,doy,n_pixels,mean,q25,q75
+no pattern change,P1,LSWI,0,305,3000,0.3325,0.2851,0.3717
+no pattern change,P1,LSWI,1,313,3000,0.3259,0.2794,0.3644
+no pattern change,P1,LSWI,2,321,3000,0.3187,0.2724,0.357
+no pattern change,P1,LSWI,3,329,3000,0.304,0.2563,0.3457
+no pattern change,P1,LSWI,4,337,3000,0.2941,0.2481,0.3371
+no pattern change,P1,LSWI,5,345,3000,0.2811,0.2412,0.3239
+no pattern change,P1,LSWI,6,353,3000,0.2721,0.2331,0.3113
+no pattern change,P1,LSWI,7,361,3000,0.2667,0.2282,0.3104
+no pattern change,P1,LSWI,8,1,3000,0.2617,0.222,0.3121
+no pattern change,P1,LSWI,9,9,3000,0.257,0.2106,0.3152
+no pattern change,P1,LSWI,10,17,3000,0.2531,0.1987,0.322
+no pattern change,P1,LSWI,11,25,3000,0.2472,0.1812,0.3267
+no pattern change,P1,LSWI,12,33,3000,0.2387,0.1677,0.3258
+no pattern change,P1,LSWI,13,41,3000,0.2257,0.1541,0.3153
+no pattern change,P1,LSWI,14,49,3000,0.205,0.1354,0.2936
+no pattern change,P1,LSWI,15,57,3000,0.1785,0.111,0.2653
+no pattern change,P1,LSWI,16,65,3000,0.152,0.0861,0.2291
+no pattern change,P1,LSWI,17,73,3000,0.1323,0.063,0.203
+no pattern change,P1,LSWI,18,81,3000,0.1168,0.0453,0.1858
+no pattern change,P1,LSWI,19,89,3000,0.1063,0.0278,0.1814
+no pattern change,P1,LSWI,20,97,3000,0.1054,0.0241,0.1926
+no pattern change,P1,LSWI,21,105,3000,0.1171,0.0344,0.2124
+no pattern change,P1,LSWI,22,113,3000,0.1391,0.0586,0.2366
+no pattern change,P1,LSWI,23,121,3000,0.1621,0.0788,0.2567
+no pattern change,P1,LSWI,24,129,3000,0.1853,0.1001,0.2803
+no pattern change,P1,LSWI,25,137,3000,0.2102,0.1281,0.301
+no pattern change,P1,LSWI,26,145,3000,0.2251,0.1467,0.3119
+no pattern change,P1,LSWI,27,153,3000,0.2418,0.1644,0.3192
+no pattern change,P1,LSWI,28,161,3000,0.2489,0.1788,0.3206
+no pattern change,P1,LSWI,29,169,3000,0.2659,0.2066,0.3264
+no pattern change,P1,EVI,0,305,3000,0.2156,0.0736,0.3759
+no pattern change,P1,EVI,1,313,3000,0.2243,0.0849,0.383
+no pattern change,P1,EVI,2,321,3000,0.2321,0.0965,0.3874
+no pattern change,P1,EVI,3,329,3000,0.2423,0.1132,0.3788
+no pattern change,P1,EVI,4,337,3000,0.2591,0.1386,0.3805
+no pattern change,P1,EVI,5,345,3000,0.2851,0.1636,0.407
+no pattern change,P1,EVI,6,353,3000,0.3118,0.1866,0.4307
+no pattern change,P1,EVI,7,361,3000,0.3355,0.2081,0.452
+no pattern change,P1,EVI,8,1,3000,0.3536,0.2191,0.4766
+no pattern change,P1,EVI,9,9,3000,0.3657,0.2244,0.4992
+no pattern change,P1,EVI,10,17,3000,0.3764,0.2187,0.5342
+no pattern change,P1,EVI,11,25,3000,0.3779,0.2089,0.5475
+no pattern change,P1,EVI,12,33,3000,0.374,0.2057,0.5395
+no pattern change,P1,EVI,13,41,3000,0.3613,0.1973,0.5133
+no pattern change,P1,EVI,14,49,3000,0.3419,0.1916,0.4766
+no pattern change,P1,EVI,15,57,3000,0.3189,0.1855,0.4407
+no pattern change,P1,EVI,16,65,3000,0.2961,0.1828,0.4073
+no pattern change,P1,EVI,17,73,3000,0.2758,0.181,0.3734
+no pattern change,P1,EVI,18,81,3000,0.2611,0.1747,0.3467
+no pattern change,P1,EVI,19,89,3000,0.2513,0.1692,0.3349
+no pattern change,P1,EVI,20,97,3000,0.2502,0.1644,0.3416
+no pattern change,P1,EVI,21,105,3000,0.2584,0.158,0.3608
+no pattern change,P1,EVI,22,113,3000,0.2753,0.1515,0.3982
+no pattern change,P1,EVI,23,121,3000,0.2924,0.15,0.4368
+no pattern change,P1,EVI,24,129,3000,0.3079,0.1514,0.4672
+no pattern change,P1,EVI,25,137,3000,0.3233,0.1519,0.4917
+no pattern change,P1,EVI,26,145,3000,0.3346,0.1573,0.5023
+no pattern change,P1,EVI,27,153,3000,0.3402,0.16,0.5069
+no pattern change,P1,EVI,28,161,3000,0.3439,0.1773,0.4976
+no pattern change,P1,EVI,29,169,3000,0.3447,0.1956,0.4857
+no pattern change,P3,LSWI,0,305,3000,0.3349,0.285,0.3755
+no pattern change,P3,LSWI,1,313,3000,0.3272,0.2812,0.3638
+no pattern change,P3,LSWI,2,321,3000,0.3171,0.2687,0.3552
+no pattern change,P3,LSWI,3,329,3000,0.3074,0.257,0.3488
+no pattern change,P3,LSWI,4,337,3000,0.2989,0.2471,0.3446
+no pattern change,P3,LSWI,5,345,3000,0.2949,0.246,0.3388
+no pattern change,P3,LSWI,6,353,3000,0.2946,0.2493,0.3333
+no pattern change,P3,LSWI,7,361,3000,0.2947,0.2491,0.3335
+no pattern change,P3,LSWI,8,1,3000,0.2932,0.248,0.3356
+no pattern change,P3,LSWI,9,9,3000,0.2927,0.2458,0.3407
+no pattern change,P3,LSWI,10,17,3000,0.2931,0.2416,0.3501
+no pattern change,P3,LSWI,11,25,3000,0.2914,0.2339,0.3549
+no pattern change,P3,LSWI,12,33,3000,0.2845,0.2239,0.3521
+no pattern change,P3,LSWI,13,41,3000,0.2716,0.2122,0.3397
+no pattern change,P3,LSWI,14,49,3000,0.253,0.1957,0.3195
+no pattern change,P3,LSWI,15,57,3000,0.231,0.1737,0.2974
+no pattern change,P3,LSWI,16,65,3000,0.208,0.15,0.2761
+no pattern change,P3,LSWI,17,73,3000,0.19,0.1294,0.2537
+no pattern change,P3,LSWI,18,81,3000,0.1784,0.1128,0.2442
+no pattern change,P3,LSWI,19,89,3000,0.1739,0.1049,0.246
+no pattern change,P3,LSWI,20,97,3000,0.1741,0.1015,0.2539
+no pattern change,P3,LSWI,21,105,3000,0.1821,0.1108,0.2675
+no pattern change,P3,LSWI,22,113,3000,0.1978,0.1268,0.279
+no pattern change,P3,LSWI,23,121,3000,0.213,0.1435,0.2951
+no pattern change,P3,LSWI,24,129,3000,0.236,0.1699,0.3129
+no pattern change,P3,LSWI,25,137,3000,0.2528,0.1887,0.3259
+no pattern change,P3,LSWI,26,145,3000,0.2655,0.2035,0.335
+no pattern change,P3,LSWI,27,153,3000,0.2819,0.223,0.3417
+no pattern change,P3,LSWI,28,161,3000,0.2864,0.2313,0.3415
+no pattern change,P3,LSWI,29,169,3000,0.2941,0.2424,0.345
+no pattern change,P3,EVI,0,305,3000,0.2737,0.1369,0.4171
+no pattern change,P3,EVI,1,313,3000,0.2863,0.1531,0.4239
+no pattern change,P3,EVI,2,321,3000,0.2945,0.1631,0.422
+no pattern change,P3,EVI,3,329,3000,0.3041,0.1784,0.4218
+no pattern change,P3,EVI,4,337,3000,0.3156,0.1954,0.4251
+no pattern change,P3,EVI,5,345,3000,0.3366,0.2168,0.4515
+no pattern change,P3,EVI,6,353,3000,0.3594,0.2322,0.4825
+no pattern change,P3,EVI,7,361,3000,0.3798,0.2367,0.5047
+no pattern change,P3,EVI,8,1,3000,0.3961,0.2324,0.525
+no pattern change,P3,EVI,9,9,3000,0.4045,0.2213,0.5448
+no pattern change,P3,EVI,10,17,3000,0.4042,0.2112,0.5568
+no pattern change,P3,EVI,11,25,3000,0.3994,0.205,0.5586
+no pattern change,P3,EVI,12,33,3000,0.391,0.1943,0.5478
+no pattern change,P3,EVI,13,41,3000,0.3778,0.1908,0.5229
+no pattern change,P3,EVI,14,49,3000,0.3621,0.1907,0.5007
+no pattern change,P3,EVI,15,57,3000,0.3426,0.1922,0.4737
+no pattern change,P3,EVI,16,65,3000,0.3186,0.1846,0.4429
+no pattern change,P3,EVI,17,73,3000,0.2999,0.1791,0.4082
+no pattern change,P3,EVI,18,81,3000,0.2922,0.1748,0.3966
+no pattern change,P3,EVI,19,89,3000,0.2898,0.1709,0.3957
+no pattern change,P3,EVI,20,97,3000,0.293,0.169,0.4118
+no pattern change,P3,EVI,21,105,3000,0.3007,0.1664,0.4307
+no pattern change,P3,EVI,22,113,3000,0.3137,0.163,0.4569
+no pattern change,P3,EVI,23,121,3000,0.3219,0.1592,0.4771
+no pattern change,P3,EVI,24,129,3000,0.3353,0.1661,0.4973
+no pattern change,P3,EVI,25,137,3000,0.3444,0.1677,0.5094
+no pattern change,P3,EVI,26,145,3000,0.3501,0.164,0.5105
+no pattern change,P3,EVI,27,153,3000,0.3533,0.1686,0.5137
+no pattern change,P3,EVI,28,161,3000,0.3587,0.1824,0.5164
+no pattern change,P3,EVI,29,169,3000,0.3682,0.1875,0.5232
+"cycle weaker, less green",P1,LSWI,0,305,2194,0.3254,0.2861,0.3498
+"cycle weaker, less green",P1,LSWI,1,313,2194,0.3141,0.2776,0.3415
+"cycle weaker, less green",P1,LSWI,2,321,2194,0.3039,0.2615,0.3372
+"cycle weaker, less green",P1,LSWI,3,329,2194,0.2896,0.2389,0.3361
+"cycle weaker, less green",P1,LSWI,4,337,2194,0.2767,0.221,0.3327
+"cycle weaker, less green",P1,LSWI,5,345,2194,0.2685,0.2153,0.3209
+"cycle weaker, less green",P1,LSWI,6,353,2194,0.2633,0.2146,0.3084
+"cycle weaker, less green",P1,LSWI,7,361,2194,0.26,0.22,0.3087
+"cycle weaker, less green",P1,LSWI,8,1,2194,0.2559,0.2229,0.3091
+"cycle weaker, less green",P1,LSWI,9,9,2194,0.2518,0.2168,0.31
+"cycle weaker, less green",P1,LSWI,10,17,2194,0.2489,0.2071,0.3177
+"cycle weaker, less green",P1,LSWI,11,25,2194,0.2422,0.1821,0.3205
+"cycle weaker, less green",P1,LSWI,12,33,2194,0.2323,0.1551,0.3176
+"cycle weaker, less green",P1,LSWI,13,41,2194,0.2184,0.1365,0.3085
+"cycle weaker, less green",P1,LSWI,14,49,2194,0.1964,0.1145,0.2868
+"cycle weaker, less green",P1,LSWI,15,57,2194,0.1686,0.0912,0.2535
+"cycle weaker, less green",P1,LSWI,16,65,2194,0.141,0.067,0.217
+"cycle weaker, less green",P1,LSWI,17,73,2194,0.1202,0.0492,0.192
+"cycle weaker, less green",P1,LSWI,18,81,2194,0.1026,0.0284,0.1747
+"cycle weaker, less green",P1,LSWI,19,89,2194,0.0928,0.0069,0.1743
+"cycle weaker, less green",P1,LSWI,20,97,2194,0.0921,-0.0057,0.1774
+"cycle weaker, less green",P1,LSWI,21,105,2194,0.1025,0.0007,0.1946
+"cycle weaker, less green",P1,LSWI,22,113,2194,0.1253,0.0244,0.213
+"cycle weaker, less green",P1,LSWI,23,121,2194,0.1477,0.0459,0.2395
+"cycle weaker, less green",P1,LSWI,24,129,2194,0.1743,0.0815,0.2681
+"cycle weaker, less green",P1,LSWI,25,137,2194,0.2056,0.1235,0.2912
+"cycle weaker, less green",P1,LSWI,26,145,2194,0.2219,0.1492,0.3048
+"cycle weaker, less green",P1,LSWI,27,153,2194,0.2496,0.1922,0.3205
+"cycle weaker, less green",P1,LSWI,28,161,2194,0.2626,0.2191,0.3233
+"cycle weaker, less green",P1,LSWI,29,169,2194,0.2857,0.2452,0.3341
+"cycle weaker, less green",P1,EVI,0,305,2194,0.2908,0.1238,0.4547
+"cycle weaker, less green",P1,EVI,1,313,2194,0.2999,0.141,0.4543
+"cycle weaker, less green",P1,EVI,2,321,2194,0.3021,0.1605,0.4421
+"cycle weaker, less green",P1,EVI,3,329,2194,0.3044,0.1894,0.4256
+"cycle weaker, less green",P1,EVI,4,337,2194,0.3161,0.2296,0.4153
+"cycle weaker, less green",P1,EVI,5,345,2194,0.3389,0.2738,0.4269
+"cycle weaker, less green",P1,EVI,6,353,2194,0.3624,0.2906,0.4379
+"cycle weaker, less green",P1,EVI,7,361,2194,0.3832,0.3105,0.4539
+"cycle weaker, less green",P1,EVI,8,1,2194,0.3985,0.3085,0.4825
+"cycle weaker, less green",P1,EVI,9,9,2194,0.4063,0.2926,0.5089
+"cycle weaker, less green",P1,EVI,10,17,2194,0.4137,0.2751,0.542
+"cycle weaker, less green",P1,EVI,11,25,2194,0.4137,0.2608,0.5517
+"cycle weaker, less green",P1,EVI,12,33,2194,0.4088,0.2565,0.5427
+"cycle weaker, less green",P1,EVI,13,41,2194,0.3953,0.2522,0.5194
+"cycle weaker, less green",P1,EVI,14,49,2194,0.3765,0.2496,0.4854
+"cycle weaker, less green",P1,EVI,15,57,2194,0.3525,0.2448,0.447
+"cycle weaker, less green",P1,EVI,16,65,2194,0.3283,0.237,0.4161
+"cycle weaker, less green",P1,EVI,17,73,2194,0.3089,0.2325,0.387
+"cycle weaker, less green",P1,EVI,18,81,2194,0.2962,0.2234,0.364
+"cycle weaker, less green",P1,EVI,19,89,2194,0.2889,0.2145,0.3545
+"cycle weaker, less green",P1,EVI,20,97,2194,0.2867,0.2086,0.3568
+"cycle weaker, less green",P1,EVI,21,105,2194,0.2919,0.2033,0.3564
+"cycle weaker, less green",P1,EVI,22,113,2194,0.3073,0.2048,0.3902
+"cycle weaker, less green",P1,EVI,23,121,2194,0.3217,0.2057,0.4282
+"cycle weaker, less green",P1,EVI,24,129,2194,0.3392,0.212,0.4619
+"cycle weaker, less green",P1,EVI,25,137,2194,0.356,0.221,0.4711
+"cycle weaker, less green",P1,EVI,26,145,2194,0.3642,0.2303,0.4836
+"cycle weaker, less green",P1,EVI,27,153,2194,0.3739,0.2496,0.4992
+"cycle weaker, less green",P1,EVI,28,161,2194,0.3818,0.266,0.5063
+"cycle weaker, less green",P1,EVI,29,169,2194,0.3889,0.288,0.5056
+"cycle weaker, less green",P3,LSWI,0,305,2194,0.2759,0.2224,0.326
+"cycle weaker, less green",P3,LSWI,1,313,2194,0.2731,0.2214,0.3225
+"cycle weaker, less green",P3,LSWI,2,321,2194,0.2713,0.2175,0.3196
+"cycle weaker, less green",P3,LSWI,3,329,2194,0.2644,0.209,0.3132
+"cycle weaker, less green",P3,LSWI,4,337,2194,0.2563,0.2037,0.2992
+"cycle weaker, less green",P3,LSWI,5,345,2194,0.2468,0.198,0.2845
+"cycle weaker, less green",P3,LSWI,6,353,2194,0.2411,0.1891,0.2799
+"cycle weaker, less green",P3,LSWI,7,361,2194,0.2376,0.1796,0.2821
+"cycle weaker, less green",P3,LSWI,8,1,2194,0.2346,0.1754,0.2818
+"cycle weaker, less green",P3,LSWI,9,9,2194,0.2332,0.1712,0.2838
+"cycle weaker, less green",P3,LSWI,10,17,2194,0.2335,0.1688,0.2899
+"cycle weaker, less green",P3,LSWI,11,25,2194,0.2331,0.1682,0.2895
+"cycle weaker, less green",P3,LSWI,12,33,2194,0.2288,0.1653,0.2812
+"cycle weaker, less green",P3,LSWI,13,41,2194,0.2204,0.1592,0.266
+"cycle weaker, less green",P3,LSWI,14,49,2194,0.2098,0.1559,0.2487
+"cycle weaker, less green",P3,LSWI,15,57,2194,0.1962,0.1445,0.2314
+"cycle weaker, less green",P3,LSWI,16,65,2194,0.1798,0.131,0.2138
+"cycle weaker, less green",P3,LSWI,17,73,2194,0.166,0.1208,0.2024
+"cycle weaker, less green",P3,LSWI,18,81,2194,0.1573,0.1105,0.1975
+"cycle weaker, less green",P3,LSWI,19,89,2194,0.152,0.1034,0.1939
+"cycle weaker, less green",P3,LSWI,20,97,2194,0.1491,0.0983,0.194
+"cycle weaker, less green",P3,LSWI,21,105,2194,0.1544,0.1026,0.2009
+"cycle weaker, less green",P3,LSWI,22,113,2194,0.1662,0.114,0.2103
+"cycle weaker, less green",P3,LSWI,23,121,2194,0.1759,0.1181,0.2247
+"cycle weaker, less green",P3,LSWI,24,129,2194,0.1932,0.1396,0.2395
+"cycle weaker, less green",P3,LSWI,25,137,2194,0.2071,0.1567,0.2509
+"cycle weaker, less green",P3,LSWI,26,145,2194,0.2183,0.1641,0.2633
+"cycle weaker, less green",P3,LSWI,27,153,2194,0.2359,0.1854,0.2771
+"cycle weaker, less green",P3,LSWI,28,161,2194,0.2423,0.1958,0.2849
+"cycle weaker, less green",P3,LSWI,29,169,2194,0.2461,0.1963,0.2902
+"cycle weaker, less green",P3,EVI,0,305,2194,0.3093,0.2191,0.4075
+"cycle weaker, less green",P3,EVI,1,313,2194,0.3151,0.2282,0.4069
+"cycle weaker, less green",P3,EVI,2,321,2194,0.3164,0.2417,0.4013
+"cycle weaker, less green",P3,EVI,3,329,2194,0.3141,0.249,0.3934
+"cycle weaker, less green",P3,EVI,4,337,2194,0.3128,0.2493,0.385
+"cycle weaker, less green",P3,EVI,5,345,2194,0.3133,0.255,0.388
+"cycle weaker, less green",P3,EVI,6,353,2194,0.3148,0.2464,0.3932
+"cycle weaker, less green",P3,EVI,7,361,2194,0.3191,0.2318,0.4042
+"cycle weaker, less green",P3,EVI,8,1,2194,0.3267,0.2183,0.4226
+"cycle weaker, less green",P3,EVI,9,9,2194,0.3322,0.1998,0.4433
+"cycle weaker, less green",P3,EVI,10,17,2194,0.3327,0.1799,0.4504
+"cycle weaker, less green",P3,EVI,11,25,2194,0.3309,0.1684,0.4505
+"cycle weaker, less green",P3,EVI,12,33,2194,0.327,0.1595,0.4397
+"cycle weaker, less green",P3,EVI,13,41,2194,0.3205,0.1538,0.4262
+"cycle weaker, less green",P3,EVI,14,49,2194,0.313,0.1498,0.4148
+"cycle weaker, less green",P3,EVI,15,57,2194,0.3008,0.1457,0.4009
+"cycle weaker, less green",P3,EVI,16,65,2194,0.2845,0.1412,0.3853
+"cycle weaker, less green",P3,EVI,17,73,2194,0.2701,0.1358,0.3689
+"cycle weaker, less green",P3,EVI,18,81,2194,0.2634,0.1336,0.364
+"cycle weaker, less green",P3,EVI,19,89,2194,0.2589,0.1329,0.3602
+"cycle weaker, less green",P3,EVI,20,97,2194,0.2588,0.1327,0.3609
+"cycle weaker, less green",P3,EVI,21,105,2194,0.259,0.132,0.3626
+"cycle weaker, less green",P3,EVI,22,113,2194,0.2617,0.128,0.3632
+"cycle weaker, less green",P3,EVI,23,121,2194,0.2626,0.1254,0.3681
+"cycle weaker, less green",P3,EVI,24,129,2194,0.2695,0.1217,0.3844
+"cycle weaker, less green",P3,EVI,25,137,2194,0.2768,0.117,0.3984
+"cycle weaker, less green",P3,EVI,26,145,2194,0.2797,0.1197,0.4016
+"cycle weaker, less green",P3,EVI,27,153,2194,0.2834,0.1158,0.415
+"cycle weaker, less green",P3,EVI,28,161,2194,0.2943,0.1243,0.4267
+"cycle weaker, less green",P3,EVI,29,169,2194,0.2959,0.1237,0.4316
+"cycle weaker, greener",P1,LSWI,0,305,3000,0.3336,0.2905,0.3744
+"cycle weaker, greener",P1,LSWI,1,313,3000,0.3226,0.2797,0.3656
+"cycle weaker, greener",P1,LSWI,2,321,3000,0.3105,0.2632,0.3564
+"cycle weaker, greener",P1,LSWI,3,329,3000,0.2901,0.2366,0.3417
+"cycle weaker, greener",P1,LSWI,4,337,3000,0.2677,0.2172,0.3227
+"cycle weaker, greener",P1,LSWI,5,345,3000,0.248,0.2024,0.303
+"cycle weaker, greener",P1,LSWI,6,353,3000,0.2358,0.1928,0.2907
+"cycle weaker, greener",P1,LSWI,7,361,3000,0.2319,0.1906,0.2901
+"cycle weaker, greener",P1,LSWI,8,1,3000,0.2315,0.1869,0.2959
+"cycle weaker, greener",P1,LSWI,9,9,3000,0.2357,0.1886,0.3058
+"cycle weaker, greener",P1,LSWI,10,17,3000,0.244,0.1906,0.3184
+"cycle weaker, greener",P1,LSWI,11,25,3000,0.2496,0.1827,0.3297
+"cycle weaker, greener",P1,LSWI,12,33,3000,0.25,0.1734,0.3394
+"cycle weaker, greener",P1,LSWI,13,41,3000,0.2423,0.1646,0.3385
+"cycle weaker, greener",P1,LSWI,14,49,3000,0.2232,0.1483,0.3221
+"cycle weaker, greener",P1,LSWI,15,57,3000,0.1937,0.1272,0.285
+"cycle weaker, greener",P1,LSWI,16,65,3000,0.158,0.0985,0.2365
+"cycle weaker, greener",P1,LSWI,17,73,3000,0.1284,0.0714,0.2013
+"cycle weaker, greener",P1,LSWI,18,81,3000,0.1057,0.046,0.1794
+"cycle weaker, greener",P1,LSWI,19,89,3000,0.0925,0.0224,0.1687
+"cycle weaker, greener",P1,LSWI,20,97,3000,0.0939,0.0167,0.1782
+"cycle weaker, greener",P1,LSWI,21,105,3000,0.1109,0.0326,0.2008
+"cycle weaker, greener",P1,LSWI,22,113,3000,0.1367,0.0635,0.2274
+"cycle weaker, greener",P1,LSWI,23,121,3000,0.1613,0.0905,0.2511
+"cycle weaker, greener",P1,LSWI,24,129,3000,0.1879,0.1239,0.2742
+"cycle weaker, greener",P1,LSWI,25,137,3000,0.2134,0.1529,0.2989
+"cycle weaker, greener",P1,LSWI,26,145,3000,0.2249,0.1609,0.315
+"cycle weaker, greener",P1,LSWI,27,153,3000,0.2474,0.1889,0.331
+"cycle weaker, greener",P1,LSWI,28,161,3000,0.2522,0.1976,0.3317
+"cycle weaker, greener",P1,LSWI,29,169,3000,0.2618,0.2166,0.3303
+"cycle weaker, greener",P1,EVI,0,305,3000,0.1463,-0.0001,0.2729
+"cycle weaker, greener",P1,EVI,1,313,3000,0.1556,0.0097,0.282
+"cycle weaker, greener",P1,EVI,2,321,3000,0.1658,0.0274,0.2878
+"cycle weaker, greener",P1,EVI,3,329,3000,0.1813,0.0498,0.2957
+"cycle weaker, greener",P1,EVI,4,337,3000,0.2065,0.0841,0.3107
+"cycle weaker, greener",P1,EVI,5,345,3000,0.2474,0.1426,0.34
+"cycle weaker, greener",P1,EVI,6,353,3000,0.2981,0.2135,0.3881
+"cycle weaker, greener",P1,EVI,7,361,3000,0.3458,0.266,0.4315
+"cycle weaker, greener",P1,EVI,8,1,3000,0.3844,0.3003,0.4741
+"cycle weaker, greener",P1,EVI,9,9,3000,0.4186,0.3204,0.5233
+"cycle weaker, greener",P1,EVI,10,17,3000,0.4502,0.329,0.5711
+"cycle weaker, greener",P1,EVI,11,25,3000,0.4647,0.3293,0.596
+"cycle weaker, greener",P1,EVI,12,33,3000,0.4679,0.3327,0.6039
+"cycle weaker, greener",P1,EVI,13,41,3000,0.457,0.334,0.5957
+"cycle weaker, greener",P1,EVI,14,49,3000,0.4314,0.3268,0.5569
+"cycle weaker, greener",P1,EVI,15,57,3000,0.3979,0.3148,0.4972
+"cycle weaker, greener",P1,EVI,16,65,3000,0.3613,0.2998,0.4359
+"cycle weaker, greener",P1,EVI,17,73,3000,0.3299,0.2869,0.3888
+"cycle weaker, greener",P1,EVI,18,81,3000,0.3079,0.2635,0.3629
+"cycle weaker, greener",P1,EVI,19,89,3000,0.2944,0.2346,0.3514
+"cycle weaker, greener",P1,EVI,20,97,3000,0.2932,0.2204,0.3633
+"cycle weaker, greener",P1,EVI,21,105,3000,0.3082,0.2325,0.3862
+"cycle weaker, greener",P1,EVI,22,113,3000,0.3371,0.2643,0.4206
+"cycle weaker, greener",P1,EVI,23,121,3000,0.3638,0.2816,0.4578
+"cycle weaker, greener",P1,EVI,24,129,3000,0.3906,0.2987,0.4899
+"cycle weaker, greener",P1,EVI,25,137,3000,0.4163,0.3103,0.5294
+"cycle weaker, greener",P1,EVI,26,145,3000,0.4296,0.3197,0.5599
+"cycle weaker, greener",P1,EVI,27,153,3000,0.4382,0.3298,0.5659
+"cycle weaker, greener",P1,EVI,28,161,3000,0.4381,0.3377,0.5592
+"cycle weaker, greener",P1,EVI,29,169,3000,0.4261,0.3542,0.5197
+"cycle weaker, greener",P3,LSWI,0,305,3000,0.3068,0.2671,0.3481
+"cycle weaker, greener",P3,LSWI,1,313,3000,0.2999,0.2649,0.3371
+"cycle weaker, greener",P3,LSWI,2,321,3000,0.2917,0.2513,0.3315
+"cycle weaker, greener",P3,LSWI,3,329,3000,0.2824,0.2351,0.3329
+"cycle weaker, greener",P3,LSWI,4,337,3000,0.2747,0.222,0.329
+"cycle weaker, greener",P3,LSWI,5,345,3000,0.2709,0.2175,0.3267
+"cycle weaker, greener",P3,LSWI,6,353,3000,0.273,0.2241,0.3231
+"cycle weaker, greener",P3,LSWI,7,361,3000,0.2757,0.2317,0.3206
+"cycle weaker, greener",P3,LSWI,8,1,3000,0.2759,0.2376,0.3149
+"cycle weaker, greener",P3,LSWI,9,9,3000,0.2767,0.2418,0.3125
+"cycle weaker, greener",P3,LSWI,10,17,3000,0.2795,0.2397,0.3194
+"cycle weaker, greener",P3,LSWI,11,25,3000,0.2828,0.2423,0.3287
+"cycle weaker, greener",P3,LSWI,12,33,3000,0.2839,0.2423,0.333
+"cycle weaker, greener",P3,LSWI,13,41,3000,0.2813,0.2376,0.3343
+"cycle weaker, greener",P3,LSWI,14,49,3000,0.2734,0.2284,0.3256
+"cycle weaker, greener",P3,LSWI,15,57,3000,0.2611,0.2152,0.3103
+"cycle weaker, greener",P3,LSWI,16,65,3000,0.2444,0.1967,0.2986
+"cycle weaker, greener",P3,LSWI,17,73,3000,0.2264,0.1784,0.2872
+"cycle weaker, greener",P3,LSWI,18,81,3000,0.2092,0.1532,0.2745
+"cycle weaker, greener",P3,LSWI,19,89,3000,0.1954,0.1312,0.2666
+"cycle weaker, greener",P3,LSWI,20,97,3000,0.1844,0.1103,0.2614
+"cycle weaker, greener",P3,LSWI,21,105,3000,0.1843,0.1171,0.2631
+"cycle weaker, greener",P3,LSWI,22,113,3000,0.198,0.1391,0.2727
+"cycle weaker, greener",P3,LSWI,23,121,3000,0.2106,0.1588,0.2809
+"cycle weaker, greener",P3,LSWI,24,129,3000,0.2284,0.1842,0.2894
+"cycle weaker, greener",P3,LSWI,25,137,3000,0.2437,0.2025,0.2996
+"cycle weaker, greener",P3,LSWI,26,145,3000,0.2549,0.2146,0.3076
+"cycle weaker, greener",P3,LSWI,27,153,3000,0.2662,0.2254,0.3177
+"cycle weaker, greener",P3,LSWI,28,161,3000,0.2734,0.2334,0.3207
+"cycle weaker, greener",P3,LSWI,29,169,3000,0.2798,0.2419,0.3282
+"cycle weaker, greener",P3,EVI,0,305,3000,0.3643,0.26,0.4778
+"cycle weaker, greener",P3,EVI,1,313,3000,0.3785,0.278,0.4942
+"cycle weaker, greener",P3,EVI,2,321,3000,0.38,0.2862,0.4816
+"cycle weaker, greener",P3,EVI,3,329,3000,0.3809,0.2862,0.4717
+"cycle weaker, greener",P3,EVI,4,337,3000,0.3846,0.2842,0.4745
+"cycle weaker, greener",P3,EVI,5,345,3000,0.3939,0.2936,0.4848
+"cycle weaker, greener",P3,EVI,6,353,3000,0.4063,0.3178,0.49
+"cycle weaker, greener",P3,EVI,7,361,3000,0.4208,0.3462,0.5013
+"cycle weaker, greener",P3,EVI,8,1,3000,0.4351,0.3736,0.5041
+"cycle weaker, greener",P3,EVI,9,9,3000,0.4427,0.3821,0.5035
+"cycle weaker, greener",P3,EVI,10,17,3000,0.4444,0.3733,0.5151
+"cycle weaker, greener",P3,EVI,11,25,3000,0.4473,0.3704,0.5281
+"cycle weaker, greener",P3,EVI,12,33,3000,0.4515,0.3767,0.5424
+"cycle weaker, greener",P3,EVI,13,41,3000,0.4543,0.3834,0.5379
+"cycle weaker, greener",P3,EVI,14,49,3000,0.4554,0.3912,0.5348
+"cycle weaker, greener",P3,EVI,15,57,3000,0.4484,0.3912,0.526
+"cycle weaker, greener",P3,EVI,16,65,3000,0.4292,0.3792,0.5001
+"cycle weaker, greener",P3,EVI,17,73,3000,0.4088,0.3604,0.4734
+"cycle weaker, greener",P3,EVI,18,81,3000,0.3959,0.3372,0.4642
+"cycle weaker, greener",P3,EVI,19,89,3000,0.3828,0.3044,0.4646
+"cycle weaker, greener",P3,EVI,20,97,3000,0.371,0.2747,0.4733
+"cycle weaker, greener",P3,EVI,21,105,3000,0.3615,0.2628,0.4658
+"cycle weaker, greener",P3,EVI,22,113,3000,0.366,0.2759,0.4661
+"cycle weaker, greener",P3,EVI,23,121,3000,0.3703,0.2928,0.4621
+"cycle weaker, greener",P3,EVI,24,129,3000,0.3818,0.3116,0.471
+"cycle weaker, greener",P3,EVI,25,137,3000,0.3953,0.3182,0.4893
+"cycle weaker, greener",P3,EVI,26,145,3000,0.4053,0.3176,0.5046
+"cycle weaker, greener",P3,EVI,27,153,3000,0.4173,0.3131,0.5197
+"cycle weaker, greener",P3,EVI,28,161,3000,0.4303,0.3419,0.5239
+"cycle weaker, greener",P3,EVI,29,169,3000,0.4463,0.3654,0.5366
+cycle stronger,P1,LSWI,0,305,3000,0.331,0.29,0.3668
+cycle stronger,P1,LSWI,1,313,3000,0.3247,0.2848,0.3587
+cycle stronger,P1,LSWI,2,321,3000,0.3168,0.2747,0.3486
+cycle stronger,P1,LSWI,3,329,3000,0.3014,0.2606,0.3379
+cycle stronger,P1,LSWI,4,337,3000,0.2859,0.2445,0.3287
+cycle stronger,P1,LSWI,5,345,3000,0.269,0.2313,0.314
+cycle stronger,P1,LSWI,6,353,3000,0.2542,0.2187,0.3022
+cycle stronger,P1,LSWI,7,361,3000,0.2412,0.2058,0.2972
+cycle stronger,P1,LSWI,8,1,3000,0.2291,0.1874,0.2938
+cycle stronger,P1,LSWI,9,9,3000,0.2169,0.1628,0.2906
+cycle stronger,P1,LSWI,10,17,3000,0.2056,0.139,0.2881
+cycle stronger,P1,LSWI,11,25,3000,0.1951,0.1168,0.2867
+cycle stronger,P1,LSWI,12,33,3000,0.1839,0.0963,0.283
+cycle stronger,P1,LSWI,13,41,3000,0.1684,0.0772,0.2702
+cycle stronger,P1,LSWI,14,49,3000,0.1467,0.0542,0.2475
+cycle stronger,P1,LSWI,15,57,3000,0.1219,0.0325,0.2185
+cycle stronger,P1,LSWI,16,65,3000,0.0982,0.0069,0.1905
+cycle stronger,P1,LSWI,17,73,3000,0.0796,-0.0135,0.171
+cycle stronger,P1,LSWI,18,81,3000,0.0654,-0.0254,0.155
+cycle stronger,P1,LSWI,19,89,3000,0.0516,-0.0392,0.138
+cycle stronger,P1,LSWI,20,97,3000,0.0462,-0.0456,0.1296
+cycle stronger,P1,LSWI,21,105,3000,0.0539,-0.0418,0.1413
+cycle stronger,P1,LSWI,22,113,3000,0.0677,-0.0264,0.1632
+cycle stronger,P1,LSWI,23,121,3000,0.0856,-0.0018,0.1818
+cycle stronger,P1,LSWI,24,129,3000,0.1125,0.0304,0.2077
+cycle stronger,P1,LSWI,25,137,3000,0.1388,0.0647,0.2246
+cycle stronger,P1,LSWI,26,145,3000,0.1488,0.0767,0.2321
+cycle stronger,P1,LSWI,27,153,3000,0.17,0.1037,0.2494
+cycle stronger,P1,LSWI,28,161,3000,0.1802,0.1139,0.2585
+cycle stronger,P1,LSWI,29,169,3000,0.203,0.1437,0.2754
+cycle stronger,P1,EVI,0,305,3000,0.217,0.1082,0.3234
+cycle stronger,P1,EVI,1,313,3000,0.2316,0.123,0.3388
+cycle stronger,P1,EVI,2,321,3000,0.2451,0.1386,0.3507
+cycle stronger,P1,EVI,3,329,3000,0.2574,0.16,0.3551
+cycle stronger,P1,EVI,4,337,3000,0.2743,0.185,0.3692
+cycle stronger,P1,EVI,5,345,3000,0.2957,0.2146,0.3871
+cycle stronger,P1,EVI,6,353,3000,0.316,0.2342,0.4009
+cycle stronger,P1,EVI,7,361,3000,0.333,0.2481,0.4207
+cycle stronger,P1,EVI,8,1,3000,0.3448,0.2562,0.4447
+cycle stronger,P1,EVI,9,9,3000,0.3535,0.2568,0.4634
+cycle stronger,P1,EVI,10,17,3000,0.361,0.2583,0.4786
+cycle stronger,P1,EVI,11,25,3000,0.3617,0.2529,0.4792
+cycle stronger,P1,EVI,12,33,3000,0.3596,0.2497,0.4698
+cycle stronger,P1,EVI,13,41,3000,0.3511,0.2445,0.4578
+cycle stronger,P1,EVI,14,49,3000,0.3371,0.2405,0.4355
+cycle stronger,P1,EVI,15,57,3000,0.3196,0.2373,0.4097
+cycle stronger,P1,EVI,16,65,3000,0.3015,0.228,0.3853
+cycle stronger,P1,EVI,17,73,3000,0.2853,0.22,0.3641
+cycle stronger,P1,EVI,18,81,3000,0.2732,0.2128,0.3485
+cycle stronger,P1,EVI,19,89,3000,0.2631,0.2032,0.3334
+cycle stronger,P1,EVI,20,97,3000,0.259,0.1959,0.3289
+cycle stronger,P1,EVI,21,105,3000,0.2603,0.1866,0.3338
+cycle stronger,P1,EVI,22,113,3000,0.2648,0.1801,0.3499
+cycle stronger,P1,EVI,23,121,3000,0.2715,0.1776,0.3651
+cycle stronger,P1,EVI,24,129,3000,0.2801,0.1823,0.3833
+cycle stronger,P1,EVI,25,137,3000,0.2882,0.1839,0.3946
+cycle stronger,P1,EVI,26,145,3000,0.2939,0.1888,0.3995
+cycle stronger,P1,EVI,27,153,3000,0.302,0.2025,0.4029
+cycle stronger,P1,EVI,28,161,3000,0.3106,0.216,0.411
+cycle stronger,P1,EVI,29,169,3000,0.3208,0.232,0.4178
+cycle stronger,P3,LSWI,0,305,3000,0.3109,0.266,0.3503
+cycle stronger,P3,LSWI,1,313,3000,0.3066,0.2648,0.3437
+cycle stronger,P3,LSWI,2,321,3000,0.3027,0.2588,0.3433
+cycle stronger,P3,LSWI,3,329,3000,0.296,0.2501,0.3411
+cycle stronger,P3,LSWI,4,337,3000,0.2889,0.2417,0.3362
+cycle stronger,P3,LSWI,5,345,3000,0.2809,0.2336,0.3283
+cycle stronger,P3,LSWI,6,353,3000,0.2766,0.2341,0.32
+cycle stronger,P3,LSWI,7,361,3000,0.2732,0.2313,0.3154
+cycle stronger,P3,LSWI,8,1,3000,0.269,0.2275,0.3107
+cycle stronger,P3,LSWI,9,9,3000,0.2657,0.2245,0.3097
+cycle stronger,P3,LSWI,10,17,3000,0.2655,0.2178,0.3173
+cycle stronger,P3,LSWI,11,25,3000,0.2669,0.2114,0.3278
+cycle stronger,P3,LSWI,12,33,3000,0.2653,0.2071,0.3318
+cycle stronger,P3,LSWI,13,41,3000,0.259,0.2002,0.3278
+cycle stronger,P3,LSWI,14,49,3000,0.2472,0.1889,0.3151
+cycle stronger,P3,LSWI,15,57,3000,0.2315,0.1752,0.2973
+cycle stronger,P3,LSWI,16,65,3000,0.2139,0.1572,0.2803
+cycle stronger,P3,LSWI,17,73,3000,0.1961,0.1394,0.2612
+cycle stronger,P3,LSWI,18,81,3000,0.1808,0.1219,0.2446
+cycle stronger,P3,LSWI,19,89,3000,0.17,0.1024,0.2406
+cycle stronger,P3,LSWI,20,97,3000,0.1615,0.0929,0.239
+cycle stronger,P3,LSWI,21,105,3000,0.1644,0.096,0.2457
+cycle stronger,P3,LSWI,22,113,3000,0.1783,0.1106,0.2553
+cycle stronger,P3,LSWI,23,121,3000,0.1903,0.1259,0.268
+cycle stronger,P3,LSWI,24,129,3000,0.2089,0.148,0.2808
+cycle stronger,P3,LSWI,25,137,3000,0.225,0.1664,0.2937
+cycle stronger,P3,LSWI,26,145,3000,0.2362,0.1787,0.2997
+cycle stronger,P3,LSWI,27,153,3000,0.2522,0.1991,0.3061
+cycle stronger,P3,LSWI,28,161,3000,0.2571,0.2064,0.3088
+cycle stronger,P3,LSWI,29,169,3000,0.264,0.2163,0.3165
+cycle stronger,P3,EVI,0,305,3000,0.2774,0.1464,0.4082
+cycle stronger,P3,EVI,1,313,3000,0.2935,0.1575,0.429
+cycle stronger,P3,EVI,2,321,3000,0.3023,0.1649,0.4315
+cycle stronger,P3,EVI,3,329,3000,0.3104,0.1743,0.4293
+cycle stronger,P3,EVI,4,337,3000,0.3213,0.1866,0.4342
+cycle stronger,P3,EVI,5,345,3000,0.3352,0.208,0.4432
+cycle stronger,P3,EVI,6,353,3000,0.3501,0.2289,0.4602
+cycle stronger,P3,EVI,7,361,3000,0.3649,0.2497,0.474
+cycle stronger,P3,EVI,8,1,3000,0.3781,0.2683,0.4863
+cycle stronger,P3,EVI,9,9,3000,0.3844,0.2692,0.4898
+cycle stronger,P3,EVI,10,17,3000,0.3856,0.2612,0.5024
+cycle stronger,P3,EVI,11,25,3000,0.3867,0.2365,0.5134
+cycle stronger,P3,EVI,12,33,3000,0.3869,0.2251,0.5162
+cycle stronger,P3,EVI,13,41,3000,0.3845,0.2325,0.5122
+cycle stronger,P3,EVI,14,49,3000,0.3805,0.2443,0.5045
+cycle stronger,P3,EVI,15,57,3000,0.3707,0.2455,0.4939
+cycle stronger,P3,EVI,16,65,3000,0.3529,0.2391,0.4739
+cycle stronger,P3,EVI,17,73,3000,0.3356,0.2326,0.4442
+cycle stronger,P3,EVI,18,81,3000,0.3261,0.2215,0.4288
+cycle stronger,P3,EVI,19,89,3000,0.317,0.2107,0.4236
+cycle stronger,P3,EVI,20,97,3000,0.3112,0.1956,0.4311
+cycle stronger,P3,EVI,21,105,3000,0.3081,0.1769,0.4324
+cycle stronger,P3,EVI,22,113,3000,0.3116,0.1635,0.4407
+cycle stronger,P3,EVI,23,121,3000,0.3137,0.1618,0.4469
+cycle stronger,P3,EVI,24,129,3000,0.3218,0.1669,0.4593
+cycle stronger,P3,EVI,25,137,3000,0.3315,0.1753,0.4694
+cycle stronger,P3,EVI,26,145,3000,0.3374,0.1857,0.4713
+cycle stronger,P3,EVI,27,153,3000,0.3484,0.1924,0.4837
+cycle stronger,P3,EVI,28,161,3000,0.3588,0.2124,0.4864
+cycle stronger,P3,EVI,29,169,3000,0.3724,0.2226,0.5104

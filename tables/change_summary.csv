@@ -1,0 +1,16 @@
+comparison,category,n_pixels,share_of_testable
+P1vP2,no change,116261,0.8579
+P1vP2,water path,4141,0.0306
+P1vP2,vegetation path,10496,0.0774
+P1vP2,both paths,1974,0.0146
+P1vP2,coupling/timing only,2651,0.0196
+P2vP3,no change,120428,0.9094
+P2vP3,water path,1897,0.0143
+P2vP3,vegetation path,6708,0.0507
+P2vP3,both paths,1024,0.0077
+P2vP3,coupling/timing only,2363,0.0178
+P1vP3,no change,65904,0.4693
+P1vP3,water path,14955,0.1065
+P1vP3,vegetation path,28148,0.2005
+P1vP3,both paths,26646,0.1898
+P1vP3,coupling/timing only,4771,0.034

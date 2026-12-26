@@ -1,0 +1,6 @@
+comparison,category,n_pixels,share_of_testable
+P1vP3,no change,69930,0.498
+P1vP3,water path,15342,0.1093
+P1vP3,vegetation path,27010,0.1923
+P1vP3,both paths,23565,0.1678
+P1vP3,coupling/timing only,4577,0.0326

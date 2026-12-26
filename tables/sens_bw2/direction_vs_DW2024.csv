@@ -1,0 +1,5 @@
+direction_P1vP3,n_pixels,p_water,p_trees,p_grass,p_flooded_vegetation,p_crops,p_shrub_and_scrub,p_built,p_bare
+no structural change,115121,0.164,0.137,0.084,0.105,0.206,0.056,0.161,0.049
+"cycle weaker, less green",1731,0.179,0.109,0.068,0.105,0.187,0.053,0.217,0.045
+"cycle weaker, greener",9144,0.111,0.169,0.092,0.071,0.253,0.059,0.16,0.045
+cycle stronger,14428,0.148,0.164,0.082,0.106,0.206,0.06,0.151,0.045

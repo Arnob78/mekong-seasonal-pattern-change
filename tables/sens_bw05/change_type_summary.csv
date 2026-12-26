@@ -1,0 +1,4 @@
+comparison,type,n_pixels,share_of_testable
+P1vP3,no change,79346,0.565
+P1vP3,level only,27749,0.1976
+P1vP3,structural,33329,0.2373

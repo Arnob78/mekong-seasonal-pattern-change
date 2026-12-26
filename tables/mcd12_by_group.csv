@@ -1,0 +1,41 @@
+group,n_pixels,family,share_2001_03,share_2022_24,change
+no change,82318,trees and woody savanna,0.0449,0.0713,0.0263
+no change,82318,shrub and grass,0.0242,0.026,0.0018
+no change,82318,permanent wetland,0.2259,0.2187,-0.0072
+no change,82318,cropland,0.3985,0.3887,-0.0098
+no change,82318,cropland/natural mosaic,0.2488,0.2416,-0.0073
+no change,82318,urban,0.0146,0.0148,0.0002
+no change,82318,water,0.0323,0.0329,0.0006
+no change,82318,other,0.0108,0.0062,-0.0047
+level only,28166,trees and woody savanna,0.073,0.0966,0.0236
+level only,28166,shrub and grass,0.0358,0.0277,-0.0081
+level only,28166,permanent wetland,0.4194,0.469,0.0495
+level only,28166,cropland,0.2299,0.1966,-0.0333
+level only,28166,cropland/natural mosaic,0.1845,0.183,-0.0015
+level only,28166,urban,0.0093,0.0095,0.0002
+level only,28166,water,0.0103,0.0126,0.0023
+level only,28166,other,0.0378,0.0051,-0.0327
+"cycle weaker, less green",2194,trees and woody savanna,0.0219,0.1152,0.0933
+"cycle weaker, less green",2194,shrub and grass,0.0161,0.0109,-0.0052
+"cycle weaker, less green",2194,permanent wetland,0.1591,0.2802,0.1211
+"cycle weaker, less green",2194,cropland,0.5147,0.2293,-0.2855
+"cycle weaker, less green",2194,cropland/natural mosaic,0.2577,0.3204,0.0627
+"cycle weaker, less green",2194,urban,0.0173,0.0185,0.0012
+"cycle weaker, less green",2194,water,0.0105,0.014,0.0035
+"cycle weaker, less green",2194,other,0.0027,0.0115,0.0088
+"cycle weaker, greener",10729,trees and woody savanna,0.0939,0.0876,-0.0062
+"cycle weaker, greener",10729,shrub and grass,0.0403,0.0389,-0.0013
+"cycle weaker, greener",10729,permanent wetland,0.1038,0.0696,-0.0342
+"cycle weaker, greener",10729,cropland,0.4195,0.4097,-0.0097
+"cycle weaker, greener",10729,cropland/natural mosaic,0.3058,0.3598,0.054
+"cycle weaker, greener",10729,urban,0.023,0.023,0.0
+"cycle weaker, greener",10729,water,0.0089,0.0089,0.0
+"cycle weaker, greener",10729,other,0.0049,0.0024,-0.0025
+cycle stronger,17017,trees and woody savanna,0.115,0.1509,0.0359
+cycle stronger,17017,shrub and grass,0.0639,0.0439,-0.02
+cycle stronger,17017,permanent wetland,0.284,0.2822,-0.0018
+cycle stronger,17017,cropland,0.3472,0.2743,-0.0729
+cycle stronger,17017,cropland/natural mosaic,0.1685,0.2254,0.0569
+cycle stronger,17017,urban,0.0115,0.012,0.0005
+cycle stronger,17017,water,0.0048,0.0052,0.0004
+cycle stronger,17017,other,0.0051,0.0061,0.001

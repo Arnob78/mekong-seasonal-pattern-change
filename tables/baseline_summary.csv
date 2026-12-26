@@ -1,0 +1,3 @@
+baseline,n_tested,share_significant,share_up,share_down,detections_in_no_change,detections_in_level_only,detections_in_cycle_weaker_less_green,detections_in_cycle_weaker_greener,detections_in_cycle_stronger,structural_not_detected
+Welch t-test P1 vs P3,140424,0.5076,0.4368,0.0708,0.4362,0.2794,0.0138,0.1003,0.1703,0.3229
+Mann-Kendall 2000-2024,140424,0.5164,0.4442,0.0722,0.442,0.2748,0.0117,0.0995,0.1721,0.314
